@@ -1,0 +1,17 @@
+# ── Streamlit Cloud production config ─────────────────────────────────────────
+
+[theme]
+base                     = "dark"
+backgroundColor          = "#0b0d12"
+secondaryBackgroundColor = "#131720"
+primaryColor             = "#6c63ff"
+textColor                = "#e2e6f3"
+font                     = "sans serif"
+
+[server]
+headless          = true
+enableCORS        = false
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats  = false
